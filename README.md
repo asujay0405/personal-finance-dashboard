@@ -1,6 +1,5 @@
 # Spendwise - Personal Finance Dashboard
 
-An interview-ready TypeScript + React solution for the fourth test program: a simple expense-tracking application.
 
 ## Run it
 
